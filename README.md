@@ -6,7 +6,7 @@ The Adaptive Information Market Mechanism (AIMM) is a new primitive for predicti
 
 Instead of a single price, AIMM quotes a range of probabilities. Boost a market's liquidity and the range widens; fund it fully and the range narrows to a point. A fully funded market behaves like an AMM, and a market boosted without limit becomes a parimutuel.
 
-AMUMA runs AIMM live on Solana devnet: [amuma-cv4.pages.dev](https://amuma-cv4.pages.dev)
+AMUMA runs AIMM live on Solana devnet: [amuma.io](https://amuma.io)
 
 ---
 
